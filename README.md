@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+SpaceSlot – Classroom Availability Finder
+Live Demo: https://spaceslot.onrender.com
 
-# Run and deploy your AI Studio app
+About
+SpaceSlot is a web-based classroom availability finder designed to simplify room management in educational institutions. It helps administrators, faculty and students identify available rooms based on timetable schedules.
 
-This contains everything you need to run your app locally.
+Key Features
+Room Availability: Find occupied and available classrooms based on selected time slots.
+Timetable Management: Upload and compare timetables across different years and sections.
+Conflict Detection: Automatically identify overlapping room allocations.
+Shared Facility Notices: Identify shared spaces such as libraries.
+Conflict Resolution: Reassign rooms or remove conflicting timetable entries.
+Role-Based Login: Separate access for Admin, Faculty and Students.
+Admin OTP Verification: Secure email OTP-based authentication for administrators.
+Technology Stack
+Frontend: React, TypeScript, Tailwind CSS
+Backend: Node.js, Express.js
+Database & Authentication: Supabase
+Build Tool: Vite
+Deployment: Render
+Version Control: Git & GitHub
+Application Architecture
+SpaceSlot uses a React frontend connected to an Express backend. Supabase provides authentication and database services, while Render hosts the application.
 
-View your app in AI Studio: https://ai.studio/apps/0d10bdcb-9632-425d-856f-3dd7e385e2ff
+Project Objective
+To simplify classroom availability checking, reduce timetable scheduling conflicts and make room allocation more efficient within educational institutions.
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
